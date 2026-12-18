@@ -1,28 +1,51 @@
-<h1 align="center">Hi There 👋 I'm Rodríguez Luca</h1>
-<h2 align="center">An argentinian .NET programmer</h2>
-<h2 align="center">Full-Stack skills oriented to back-end</h2>
-</br>
+# Luca Ezequiel Rodríguez
 
-<div align="center">
-  
-| | | |
-| --- | --- | --- |
-| <img src="https://neosmart.net/blog/wp-content/uploads/2019/06/dot-NET-Core.png" width="150"> | <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fbrandslogos.com%2Fwp-content%2Fuploads%2Fimages%2Flarge%2Fangular-icon-logo.png&f=1&nofb=1&ipt=f5a19008a5c9f96a1288c32438e2ecbe3ea8ef2209598710a340fdacc7e0e6f3&ipo=images" width="150"> | <img src="https://logodix.com/logo/1327215.png" width="150"> |
-<img src="https://www.nicepng.com/png/detail/34-345908_html-css-icon-png.png" width="530">
-</div>
+### Full-Stack Developer · Backend-Focused
 
-<div align="center">
+**Web Development · Custom Software · Digital Solutions**
 
+Based in Paraguay, I help service businesses and specialized retailers strengthen their digital presence and improve the way they work. I build business websites, practical digital tools, and custom software shaped around real workflows.
 
-<label><b>Skills:</b></label>
-<ul>
-  <li><b>ASP.NET</b> framework</li>
-  <li><b>C#, Python, Razor, HTML, CSS, JS, TS, XML, JSON and SQL</b> languages</li>
-  <li><b>OOP and functional programming</b> paradigms</li>
-  <li><b>REST, MVC and Modular Monolith</b> software architectures</li>
-  <li><b>SOLID and DRY</b>principles, and several design patterns like <b>Dependency Injection</b></li>
-  <li><b>Web Layout Design, Relational Database Design and Normalization</b> knowledge</li>
-  <li><b>Angular, Entity Framework, Dapper, Mailkit and Bootstrap</b> libraries</li>
-</ul>
-</br>
-<navbar>Reach me in <a href="https://www.linkedin.com/in/luca-ez-ro/" target="_blank"><img src="https://i.pinimg.com/originals/ce/09/3c/ce093c7214ad357bb665cfd2f66a8b6b.png" width="30"></a>, and write me to <a href="mailto:luca.ezequiel.rodriguez@gmail.com" target="_blank"><img src="https://logospng.org/download/gmail/logo-gmail-4096.png" width="30"</a></navbar>
+[Portfolio](https://lucarodriguez.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-ez-ro/) · [GitHub](https://github.com/LucaRoez)
+
+## What I Do
+
+- **Business websites and landing pages** that present services clearly and make it easy for customers to get in touch.
+- **Custom business software** to organize information and simplify day-to-day processes.
+- **Digital presence and customer contact setup**, including Google Business Profile, WhatsApp Business, catalogs, forms, and booking flows.
+
+## Selected Projects
+
+### [Personal Portfolio](https://github.com/LucaRoez/Personal-Portfolio) · [Live site](https://lucarodriguez.pages.dev/)
+
+A business portfolio presenting my web development, software, and digital services. Built with React and Vite, with responsive layouts and a serverless contact form.
+
+**React · JavaScript · Bootstrap · Cloudflare Pages Functions**
+
+### [Norden E-commerce](https://github.com/LucaRoez/Norden-Ecommerce)
+
+A responsive e-commerce demo for home decor and lifestyle products. It explores product discovery, catalog organization, and a streamlined shopping experience.
+
+**React · TypeScript · Vite · Tailwind CSS · shadcn/ui**
+
+## Technologies and Knowledge
+
+**Backend:** C#, .NET / ASP.NET Core, REST APIs, Entity Framework, Dapper, MailKit, Python
+
+**Frontend:** React, Angular, TypeScript, JavaScript, Razor, HTML, CSS, Bootstrap, Tailwind CSS
+
+**Data:** SQL, relational database design, and normalization
+
+**Software design:** Object-oriented and functional programming, MVC, modular monoliths, SOLID, DRY, dependency injection, and common design patterns
+
+**Other:** XML, JSON, Git, and GitHub
+
+## How I Work
+
+I start by understanding the business need, then define a clear scope and build a solution that is useful, maintainable, and appropriate to the project. I value direct communication, practical decisions, and software that supports the people who use it.
+
+## Contact
+
+- **Email:** [luca.ezequiel.rodriguez@gmail.com](mailto:luca.ezequiel.rodriguez@gmail.com)
+- **WhatsApp:** [Start a conversation](https://wa.me/595994740466)
+- **LinkedIn:** [luca-ez-ro](https://www.linkedin.com/in/luca-ez-ro/)
